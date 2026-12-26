@@ -2,6 +2,6 @@
   "name": "obsidian-prism",
   "displayName": "Antigravity Prism Billing",
   "description": "Pure-CDP optical UI, real-time CNY/USD billing & heatmap, native screenshot annotation studio, prompt workbench, online 4K wallpapers, and interactive 4-season atmosphere studio (derived from Obsidian Prism).",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "logo": "assets/logo.svg"
 }

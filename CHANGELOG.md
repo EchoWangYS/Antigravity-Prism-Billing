@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.3.3] - 2026-12-26
+### Bug 修复
+- **修复「隐藏窗口截图」误将浏览器等其他窗口一并最小化的问题（`prism-snip.cs`）**：
+  - 原 `FindAntigravityWindows()` 会按窗口标题包含 `"Antigravity"` 模糊匹配，导致标题里含 `Antigravity` 的浏览器（如 Edge/IE/Chrome 打开 GitHub 仓库页）或文件夹窗口被误判一并最小化
+  - 现改为严格按 `Antigravity` / `Antigravity-cn` 进程 ID 匹配无父级顶层主窗口（`GW_OWNER == 0`），并在前台窗口兜底中增加进程 ID 校验，绝不再误伤其他应用窗口
+
 ## [v1.3.2] - 2026-12-26
 ### 真实扁圆雨滴物理重构 + 四季全场景互动彩蛋
 - **🌧 真实玻璃雨滴与动态湿痕重构（`atmosphere-engine.js`）**：

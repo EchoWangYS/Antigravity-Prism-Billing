@@ -1,6 +1,6 @@
 {
   "name": "antigravity-prism-billing",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "Antigravity Prism Billing — Pure-CDP optical UI, real-time CNY/USD billing & 6-month heatmap, native high-DPI screenshot & annotation studio, prompt snippets workbench, online 4K wallpapers, and 4-season interactive atmosphere studio for Antigravity. Derived from Obsidian Prism (GPL-3.0).",
   "license": "GPL-3.0-only",
   "author": "EchoWangYS (derived from Obsidian Prism by RMvdesi)",

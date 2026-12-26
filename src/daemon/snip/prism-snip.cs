@@ -29,11 +29,13 @@ namespace PrismSnip
         [DllImport("user32.dll")] public static extern IntPtr GetForegroundWindow();
         [DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(IntPtr hWnd, out uint lpdwProcessId);
         [DllImport("user32.dll")] public static extern bool EnumWindows(EnumWindowsProc lpEnumFunc, IntPtr lParam);
+        [DllImport("user32.dll")] public static extern IntPtr GetWindow(IntPtr hWnd, uint uCmd);
         [DllImport("user32.dll", CharSet = CharSet.Unicode)] public static extern int GetWindowText(IntPtr hWnd, StringBuilder lpString, int nMaxCount);
         [DllImport("user32.dll")] public static extern int GetWindowTextLength(IntPtr hWnd);
         public delegate bool EnumWindowsProc(IntPtr hWnd, IntPtr lParam);
         public static readonly IntPtr DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2 = new IntPtr(-4);
         public static readonly IntPtr HWND_TOPMOST = new IntPtr(-1);
+        public const uint GW_OWNER = 4;
         public const uint SWP_SHOWWINDOW = 0x0040;
         public const int SW_SHOW = 5;
         public const int SW_MINIMIZE = 6;
@@ -68,9 +70,8 @@ namespace PrismSnip
             catch { try { SetProcessDPIAware(); } catch { } }
         }
 
-        public static List<IntPtr> FindAntigravityWindows()
+        public static HashSet<uint> GetAntigravityProcessIds()
         {
-            var list = new List<IntPtr>();
             var procIds = new HashSet<uint>();
             try
             {
@@ -85,21 +86,27 @@ namespace PrismSnip
                 }
             }
             catch { }
+            return procIds;
+        }
+
+        public static List<IntPtr> FindAntigravityWindows()
+        {
+            var list = new List<IntPtr>();
+            var procIds = GetAntigravityProcessIds();
+            if (procIds.Count == 0) return list;
             EnumWindows(delegate(IntPtr hWnd, IntPtr lParam)
             {
                 if (!IsWindowVisible(hWnd) || IsIconic(hWnd)) return true;
+                if (GetWindow(hWnd, GW_OWNER) != IntPtr.Zero) return true;
+                uint pid;
+                GetWindowThreadProcessId(hWnd, out pid);
+                if (!procIds.Contains(pid)) return true;
                 int len = GetWindowTextLength(hWnd);
                 if (len <= 0) return true;
                 var sb = new StringBuilder(len + 1);
                 GetWindowText(hWnd, sb, sb.Capacity);
-                string title = sb.ToString();
-                if (string.IsNullOrWhiteSpace(title)) return true;
-                uint pid;
-                GetWindowThreadProcessId(hWnd, out pid);
-                if (procIds.Contains(pid) || title.IndexOf("Antigravity", StringComparison.OrdinalIgnoreCase) >= 0)
-                {
-                    list.Add(hWnd);
-                }
+                if (string.IsNullOrWhiteSpace(sb.ToString())) return true;
+                list.Add(hWnd);
                 return true;
             }, IntPtr.Zero);
             return list;
@@ -1716,7 +1723,7 @@ namespace PrismSnip
             {
                 var b0 = SystemInformation.VirtualScreen;
                 var ws = Native.FindAntigravityWindows();
-                SafeWriteLine(string.Format("{{\"ok\":true,\"selfTest\":true,\"version\":\"1.2.4\",\"width\":{0},\"height\":{1},\"agyWindows\":{2}}}", b0.Width, b0.Height, ws.Count));
+                SafeWriteLine(string.Format("{{\"ok\":true,\"selfTest\":true,\"version\":\"1.3.3\",\"width\":{0},\"height\":{1},\"agyWindows\":{2}}}", b0.Width, b0.Height, ws.Count));
                 return 0;
             }
 
@@ -1727,7 +1734,12 @@ namespace PrismSnip
                 hiddenWins = Native.FindAntigravityWindows();
                 if (hiddenWins.Count == 0 && prevFg != IntPtr.Zero && Native.IsWindowVisible(prevFg))
                 {
-                    hiddenWins.Add(prevFg);
+                    uint fgPid;
+                    Native.GetWindowThreadProcessId(prevFg, out fgPid);
+                    if (Native.GetAntigravityProcessIds().Contains(fgPid))
+                    {
+                        hiddenWins.Add(prevFg);
+                    }
                 }
                 foreach (var h in hiddenWins) Native.ShowWindow(h, Native.SW_MINIMIZE);
                 Thread.Sleep(Math.Max(340, delayMs));

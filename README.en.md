@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="License: GPL-3.0" /></a>
-  <img src="https://img.shields.io/badge/Version-v1.3.2-6366f1.svg" alt="Version: v1.3.2" />
+  <img src="https://img.shields.io/badge/Version-v1.3.3-6366f1.svg" alt="Version: v1.3.3" />
   <a href="https://afdian.com/a/echo_wys"><img src="https://img.shields.io/badge/Sponsor-Afdian-946ce6.svg" alt="Afdian" /></a>
 </p>
 

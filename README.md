@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="License: GPL-3.0" /></a>
-  <img src="https://img.shields.io/badge/Version-v1.3.2-6366f1.svg" alt="Version: v1.3.2" />
+  <img src="https://img.shields.io/badge/Version-v1.3.3-6366f1.svg" alt="Version: v1.3.3" />
   <img src="https://img.shields.io/badge/Mode-Pure%20CDP%20%7C%20Zero%20app.asar%20Patch-10b981.svg" alt="Zero app.asar Patch" />
   <a href="https://afdian.com/a/echo_wys"><img src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E8%AF%B7%E4%BD%9C%E8%80%85%E5%96%9D%E6%9D%AF%E5%92%96%E5%95%A1-946ce6.svg" alt="爱发电支持" /></a>
 </p>
