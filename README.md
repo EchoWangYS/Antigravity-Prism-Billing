@@ -1,131 +1,121 @@
 # Antigravity Prism Billing
 
 <p align="center">
-  <strong>专为 Google Antigravity 打造的一站式纯 CDP 零入侵增强套件</strong><br/>
-  全界面汉化 · 实时额度与 512K 上下文监控 · 人民币/美元账单与半年热力图 · 仿微信截图标注 · 常用提示词 · 在线 4K 壁纸 · 四季互动窗景
+  <strong>面向 Google Antigravity 的纯 CDP 零入侵效率增强套件</strong><br/>
+  额度与成本监控 · 半年用量热力图 · 原生截图标注 · 常用提示词与对话导出 · 全界面汉化 · 主题与壁纸管理
 </p>
 
 <p align="center">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="License: GPL-3.0" /></a>
-  <img src="https://img.shields.io/badge/Version-v1.3.3-6366f1.svg" alt="Version: v1.3.3" />
-  <img src="https://img.shields.io/badge/Mode-Pure%20CDP%20%7C%20Zero%20app.asar%20Patch-10b981.svg" alt="Zero app.asar Patch" />
-  <a href="https://afdian.com/a/echo_wys"><img src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E8%AF%B7%E4%BD%9C%E8%80%85%E5%96%9D%E6%9D%AF%E5%92%96%E5%95%A1-946ce6.svg" alt="爱发电支持" /></a>
+  <img src="https://img.shields.io/badge/Version-v1.3.3-4f46e5.svg" alt="Version: v1.3.3" />
+  <img src="https://img.shields.io/badge/Platform-Windows-0ea5e9.svg" alt="Platform: Windows" />
+  <img src="https://img.shields.io/badge/Mode-Pure%20CDP%20%7C%20Zero%20ASAR%20Patch-10b981.svg" alt="Pure CDP" />
+  <a href="https://afdian.com/a/echo_wys"><img src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E8%87%AA%E6%84%BF%E6%94%AF%E6%8C%81-946ce6.svg" alt="爱发电支持" /></a>
 </p>
 
 <p align="center">
-  简体中文 | <a href="./README.en.md">English</a> | <a href="./CHANGELOG.md">更新日志</a> | <a href="https://afdian.com/a/echo_wys">❤️ 爱发电支持</a>
+  简体中文 | <a href="./README.en.md">English</a> | <a href="./CHANGELOG.md">更新日志</a> | <a href="https://afdian.com/a/echo_wys">爱发电支持</a>
 </p>
 
 ---
 
-> **开源致谢与衍生声明**
-> 本项目基于优秀开源项目 **[RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism)**（`v1.1.2`, **GPL-3.0**）进行深度功能扩展与体验重构，完整保留其零入侵底座能力并新增账单大盘、截图标注、提示词工坊、在线 4K 图库与四季互动氛围等原创模块；账单价值折算思路致敬 **[elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer)**（**MIT**）。
-> 本项目遵循 **GPL-3.0** 协议完全免费开源，非 Obsidian Prism 官方发行版，亦与 Google LLC 无关。完整版权与第三方声明请参阅 [`NOTICE`](./NOTICE) 与 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)。
+> **项目说明与上游致谢**  
+> 本项目基于开源项目 **[RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism)**（`v1.1.2`, **GPL-3.0**）进行二次开发与扩展，保留其零入侵 CDP 底座、汉化与光学主题能力，并新增账单成本核算、原生截图标注、提示词工坊、在线 4K 壁纸图库与可选窗景氛围模块；模型价值折算思路参考自 **[elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer)**（**MIT**）。  
+> 本项目遵循 **GPL-3.0** 协议完全免费开源，非 Obsidian Prism 官方版本，与 Google LLC 无关。完整法律声明见 [`NOTICE`](./NOTICE) 与 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)。
 
 ---
 
-## 功能全景（安装即得）
+## 功能总览
 
-> 下方完整列出安装本项目后可直接获得的全部实用能力，并明确区分「继承并优化自 Obsidian Prism 底座」与「本项目新增 / 深度重构」。
-
-### 一、基础核心能力（继承并优化自 Obsidian Prism 底座）
-
-#### 1. 纯 CDP 零入侵架构 + 全界面中文汉化
-- **绝不修改 `app.asar`**、不破坏官方客户端数字签名，账号安全合规；Antigravity 官方每次更新后无需重打补丁，一键热挂载即刻恢复。
-- 内置完整纯 CDP **全界面中文汉化**（菜单、设置、工作区、模型与额度提示），开箱即用。
-
-#### 2. 输入框实时额度、上下文 512K 试剂管与推理滑块
-- **实时遥测状态条**：在对话输入框底部（含新建对话欢迎页）即时展示当前会话上下文占比、生成速度（`tok/s`）、缓存命中率，以及当前模型组的 **5 小时 / 7 天剩余额度**。
-- **512K 实体液位试剂管 & 配额池浮窗**：点击底部状态条展开可视化液位瓶，一目了然查看 Gemini 与 Claude / GPT 的 5h / 7d 剩余百分比与精准重置倒计时。
-- **可视化推理等级滑块（Effort Slider）**：在模型选择器内直接滑动调节推理深度（Low / Medium / High / XHigh）。
-
-#### 3. 光学毛玻璃主题、动态壁纸引擎与 Prism Dock 控制中心
-- **多套明暗光学主题与自定义壁纸**：支持本地静态图与视频动态壁纸，提供毛玻璃模糊度、亮度、对比度、饱和度调节与**壁纸动态光学取色**（自动匹配界面主题色）。
-- **右侧 Prism Dock 控制面板**：一站式管理主题、壁纸、工作区布局、桌宠挂件、遥测开关与快捷搜索（并已深度整合本项目全部新增开关）。
+| 模块 | 核心实用能力 | 来源说明 |
+| :--- | :--- | :--- |
+| **额度监控与成本账单** | 底部 5h/7d 实时配额与 512K 上下文监控 + 顶栏人民币/美元消费大盘、半年热力图、预算预警与月报导出 | 底座遥测 + **本版新增** |
+| **原生截图标注（Windows）** | 保留/隐藏窗口截图直插对话，支持多形状圈选、画笔/矩形马赛克、箭头、文字与高级调色板 | **本版新增**（纯 C# 源码） |
+| **提示词与界面精简** | 可排序/编辑的常用提示词模板、一键导出当前对话为 Markdown、隐藏重复用量与广告栏开关 | **本版新增** |
+| **零入侵架构与汉化** | 纯 CDP 挂载不修改 `app.asar`，官方更新无破坏，开箱提供完整中文界面与推理等级滑块 | 继承并优化自 Obsidian Prism |
+| **主题、壁纸与可选氛围** | 光学毛玻璃主题、本地图片/视频壁纸 + 国内直连 4K 在线图库 + 可选低占用四季窗景特效 | 底座引擎 + **本版新增** |
 
 ---
 
-### 二、本项目新增与深度重构功能
+## 核心功能详解
 
-#### 4. 顶栏通透磨砂「额度价值与用量大盘」
-- **实时人民币（¥）/ 美元（$）价值折算**：内置主流模型公开 API 费率并区分缓存折扣，支持一键联网同步 `models.dev` 最新价格表。
-- **多维度消费统计与回本监控**：支持 **日均（含活跃日均 / 自然日均 / 平时中位数）/ 今日 / 近 7 天 / 近 30 天 / 全部** 切换，实时展示缓存命中率、缓存已省金额、自定义订阅月费回本倍数与按模型拆解明细。
-- **近半年每日用量热力图 + 防丢账本**：顶栏直接悬停查看过去 26 周每天 Token 与折合金额，并独立高水位增量归档至本地 `billing-ledger-history.json`，防止旧会话清理丢失历史记录。
-- **月度预算进度条 & 一键导出月报**：支持设置自然月预算（超 80% 预警、超 100% 提醒），一键复制 Markdown 账单月报表格。
+### 1. 实时额度监控与成本账单中心
+- **底部实时状态条与 512K 上下文试剂管**（继承并优化自 Obsidian Prism）：在对话输入框底部（含新建对话页）实时显示当前会话上下文占用率、生成速度（`tok/s`）、缓存命中率，以及 Gemini 与 Claude / GPT 的 **5 小时 / 7 天剩余额度与重置倒计时**。
+- **顶栏「额度价值与用量大盘」**（本版新增）：
+  - **人民币（¥）/ 美元（$）实时折算**：内置主流模型公开 API 单价并区分缓存读取折扣，支持一键同步 `models.dev` 最新费率表。
+  - **多周期统计与回本对比**：支持切换 **日均（附带平时中位数）/ 今日 / 7 天 / 30 天 / 全部**，展示缓存已省金额、自定义订阅月费回本倍数及按模型拆解明细。
+  - **近半年每日用量热力图与防丢账本**：顶栏悬停可查看过去 26 周每天 Token 与折合金额，并独立增量归档至本地 `billing-ledger-history.json`，避免历史会话清理导致记录丢失。
+  - **预算管理与月报导出**：支持设置月度预算进度条（超 80% 预警、超 100% 提醒），一键复制 Markdown 格式账单月报。
 
-#### 5. 原生高分屏仿微信「截图标注工作台」（Windows）
-- 聊天输入框 `+` 号右侧集成 **`✂ ▾`** 按钮，支持 **保留窗口截图（`Alt+Shift+A`）** 与 **隐藏窗口截图（`Alt+Shift+S`）**（仅精准最小化 Antigravity 主窗口，绝不误伤浏览器或其他应用，截完自动恢复前台），一键直插对话并同步剪贴板。
-- **现代圆角玻璃悬浮工具栏** + 上下文二级子胶囊：
-  - **多形状圈选标注**：矩形 / 圆形 / 圆角矩形 / 五角星 / 心形（按住 `Shift` 锁定 1:1 比例）
-  - **马赛克双模式**：画笔涂抹（默认）+ 矩形打码，支持细 / 中 / 粗三档颗粒度
-  - **箭头、自由画笔、序号标点（①②③）与内联文字标注（`T`）**：支持微软雅黑 / 黑体 / 宋体 / 楷体 / Consolas 与多档字号
-  - **高级调色板**：常用色圆点 + **连续 HSV 色谱框与色相滑条** + **蜂窝六边形色盘**
-  - 支持 `Ctrl+Z` / 右键撤销；源码为纯可读 C#（[`src/daemon/snip/prism-snip.cs`](./src/daemon/snip/prism-snip.cs)），安装时由 Windows 内置 `csc.exe` 本地编译，**仓库内零不透明 `.exe` 二进制**。
-- 顺带提供原生 Win32 文件对话框回退，修复源码模式下壁纸设置「选择媒体」无法弹窗的问题。
+### 2. 原生高分屏截图标注工作台（Windows，本版新增）
+- **双模式快速截取**：聊天输入框 `+` 号旁集成 `✂ ▾` 按钮，支持 **保留窗口截图（`Alt+Shift+A`）** 与 **隐藏窗口截图（`Alt+Shift+S`）**（严格仅最小化 Antigravity 自身进程窗口，不误伤浏览器或其他应用，完成后自动恢复前台）。
+- **无损直插对话**：支持 Per-Monitor DPI 高分屏 1:1 截取，完成标注后一键插入当前对话并同步写入系统剪贴板。
+- **完整实用标注工具**：
+  - 矩形 / 圆形 / 圆角矩形 / 五角星 / 心形圈选（按住 `Shift` 锁定 1:1 比例）
+  - 画笔涂抹与矩形打码双模式马赛克（三档颗粒度）
+  - 箭头、自由画笔、序号标点（①②③）与内联文字标注（支持常用中英文字体及多档字号）
+  - 常用色圆点 + 连续 HSV 色谱框 + 蜂窝六边形调色板，支持 `Ctrl+Z` / 右键撤销
+- **源码透明**：源码为纯可读 C#（[`src/daemon/snip/prism-snip.cs`](./src/daemon/snip/prism-snip.cs)），安装时由 Windows 内置 `csc.exe` 本地编译，**仓库内不包含任何预编译 `.exe` 二进制文件**。
 
-#### 6. 输入框 `⚡` 常用提示词与界面精简工具箱
-- **常用提示词模板库**：内置 6 套高频中文提示词（深度总结、代码审查、逐句润色、报错排查、对比表格、地道英译），支持**上下排序（`↑`/`↓`）**、**自带与自定义模板全部可编辑（`✎`）**、新建/删除与一键**「↺ 恢复默认」**，点击秒插输入框。
-- **一键导出当前对话为 Markdown**：自动整理问答并同步下载 `.md` 文件 + 复制到剪贴板。
-- **界面精简实时开关**：在 `Prism 设置 -> 工作区` 或 `⚡` 抽屉内一键显隐「顶栏账单胶囊」「模型菜单『查看用量明细』」「Upgrade to AI Ultra 广告栏」「输入框截图按钮」。
+### 3. 提示词工作台、对话导出与界面精简（本版新增）
+- **常用提示词模板（`⚡`）**：内置 6 套高频中文提示词（深度总结、代码审查、逐句润色、报错排查、对比表格、地道英译），支持上下调整顺序、编辑自带与自定义模板、一键恢复默认，点击直接插入输入框。
+- **对话一键导出 Markdown**：快速将当前会话整理为结构化 `.md` 文件下载并同步复制到剪贴板。
+- **可视化界面精简开关**：可在 `Prism 设置 -> 工作区` 或 `⚡` 面板中随时开关「顶栏账单胶囊」「隐藏模型菜单重复的『查看用量明细』」「隐藏『Upgrade to AI Ultra』推广栏」「输入框截图按钮」。
 
-#### 7. 国内直连免 Key「在线 4K 壁纸图库」
-- 在 Prism 壁纸面板内置 **「在线图库」**：聚合 **Bing 每日 4K**、**Bing 壁纸关键词搜索** 与 **360 4K 分类壁纸**，免 API Key、国内直连高速预览，点击一键下载到 `~/Pictures/Antigravity-Wallpapers/` 并原生融合应用。
+### 4. 纯 CDP 零入侵架构、全界面汉化与推理调节（继承并优化自 Obsidian Prism）
+- **账号与客户端安全**：完全通过 Chrome DevTools Protocol（CDP）工作，**不修改 `app.asar`**、不破坏官方数字签名；Antigravity 自动更新后无需重打补丁，启动即可恢复。
+- **全界面中文汉化**：覆盖主界面菜单、设置项与常用提示文本。
+- **推理等级滑块（Effort Slider）**：在模型选择器内直接可视化调节推理深度，配合右侧 **Prism Dock** 控制中心集中管理全部外观、遥测与工作区设置（支持关键词检索）。
 
-#### 8. 四季写实互动「氛围窗景特效（Atmosphere Studio）」+ Web Audio 专属音效
-- 位于 **Prism 设置 -> 外观 -> 05 / 氛围窗景特效**（默认关闭，30fps 限帧，切走窗口 0% CPU，默认开启边缘留白护眼模式，全套纯 Web Audio 实时程序合成环境音效、零外部音频体积）：
-  - **🌧 窗景大雨**：扁圆重力水珠动态冲刷蒸发湿痕 + 窗外斜雨幕 + 打窗雨声与远雷；**点击空白雨窗浮现「哈气雾窗猫爪印」**，几秒后随水汽消散。
-  - **❄️ 冬日大雪**：多瓣绵软纷飞大雪 + 冬日柔风；页面底部随时间**自然积累厚雪坡（最高约 54px，智能避让「设置」与聊天输入框绝不挡字）**，**点击积雪可踩出脚印坑、扬起雪粒并响起清脆「咯吱」踩雪声**。
-  - **✨ 星夜流星**：暖金黄璀璨星点与流萤 + 定时划过的流星 + 夏夜微风虫鸣；**点中任意星星瞬间化作流星划过夜空**，几秒后原位缓缓重现。
-  - **🌸 春日落樱**：瓷白淡绯 3D 受光樱花瓣 + 近景大花瓣 + 春风与日式玻璃风铃；**点中飘过的花瓣会被轻弹向反方向翻飞**。
-
-#### 9. 欢迎页互动「星光小猫」与诗意语录
-- 新建对话欢迎卡片内置可随鼠标转眼、点击/拖拽 Q 弹互动的星光小猫与可点击切换的 24 句诗意哲学语录（支持自定义替换本地 GIF/WebP 动图）。
+### 5. 主题、在线 4K 壁纸与可选氛围体验
+- **光学主题与本地壁纸引擎**（继承自 Obsidian Prism，本版修复源码模式「选择媒体」原生弹窗）：支持明暗毛玻璃主题、本地图片与视频动态壁纸、模糊度/亮度/对比度调节及壁纸动态取色。
+- **国内直连免 Key 在线 4K 图库**（本版新增）：内置 Bing 每日 4K、Bing 关键词搜索与 360 4K 分类壁纸，一键下载缓存至 `~/Pictures/Antigravity-Wallpapers/` 并直接应用。
+- **可选氛围窗景与欢迎页小猫**（本版新增，默认关闭）：在 `Prism 设置 -> 外观` 中可按需开启雨窗、冬雪（含避让按钮的底部积雪）、星夜或落樱 4 套轻量画布效果与 Web Audio 环境音效（30fps 限帧、切窗自动暂停 0% CPU）；新建对话欢迎卡片提供互动小猫与诗意短句（支持替换本地动图）。
 
 ---
 
 ## 快速安装
 
-> **前置要求**：Windows 10 / 11（已安装 Antigravity 客户端；无需手动装 Node.js，可直接使用 Antigravity 自带的 `agy-node` 或系统 Node.js >= 22）。
+> **运行环境**：Windows 10 / 11，已安装 Google Antigravity 客户端（可直接使用 Antigravity 自带的 `agy-node`，无需单独安装 Node.js；或使用系统 Node.js >= 22）。
 
 ```powershell
-# 1. 克隆或下载本项目源码后进入目录
+# 1. 克隆或下载仓库源码并进入目录
 git clone https://github.com/EchoWangYS/Antigravity-Prism-Billing.git
 cd Antigravity-Prism-Billing
 
-# 2. 一键安装并热启动（自动同步插件、本地编译原生截图器并接管当前窗口）
+# 2. 一键安装并热启动（自动同步插件、本地编译截图工具并挂载当前窗口）
 # 方式 A：使用系统 Node.js
 node tools/install-plugin.cjs
 
-# 方式 B：直接使用 Antigravity 自带 Node（无需单独装 Node.js）
+# 方式 B：直接使用 Antigravity 自带 Node
 & "$env:APPDATA\Antigravity\bin\agy-node.cmd" tools/install-plugin.cjs
 ```
 
-> 若此前 Antigravity 启动时未带 `--remote-debugging-port=0`，安装器会自动为桌面/开始菜单快捷方式补齐该参数，重启一次 Antigravity 即可长期自动生效。
+> 若此前启动 Antigravity 时未开启 `--remote-debugging-port=0`，安装脚本会自动为桌面/开始菜单快捷方式补齐该参数，重启一次 Antigravity 即可长期自动生效。
 
-### 查看状态与卸载
+### 常用维护命令
 
 ```powershell
-# 查看守护进程与窗口连接状态
+# 查看守护进程与连接状态
 node tools/install-plugin.cjs --status
 
-# 完整卸载还原
+# 完整卸载并还原
 node tools/install-plugin.cjs --uninstall
 ```
 
 ---
 
-## ❤️ 支持与打赏（完全自愿）
+## 自愿支持
 
-本项目遵循 **GPL-3.0** 协议**永久免费开源**，所有功能均无任何付费墙或功能限制。  
-如果这个小工具让你的 Antigravity 日常使用更顺手、更治愈，欢迎去爱发电请作者喝杯咖啡，感谢每一份鼓励！
+本项目遵循 **GPL-3.0** 协议永久免费开源，无任何功能限制或付费墙。如果这个工具提升了你的日常使用体验，欢迎在爱发电自愿请作者喝杯咖啡：
 
-- **爱发电主页**：<https://afdian.com/a/echo_wys>
+- **爱发电**：<https://afdian.com/a/echo_wys>
 
 ---
 
 ## 开源协议与致谢
 
-- **本项目协议**：[GNU General Public License v3.0 (`GPL-3.0-only`)](./LICENSE)
-- **核心底座致谢**：[RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism)（GPL-3.0）
-- **账单思路致谢**：[elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer)（MIT）
-- 其余吸收与致谢的上游 MIT 组件请详见 [`NOTICE`](./NOTICE) 与 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)。
+- **开源协议**：[GNU General Public License v3.0 (`GPL-3.0-only`)](./LICENSE)
+- **核心底座**：[RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism)（GPL-3.0）
+- **账单参考**：[elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer)（MIT）
+- 其余上游 MIT 组件声明详见 [`NOTICE`](./NOTICE) 与 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)。
