@@ -1,0 +1,19 @@
+{
+  "name": "antigravity-prism-billing",
+  "version": "1.3.2",
+  "createdAt": "2026-12-26",
+  "upstream": {
+    "obsidianPrism": "1.1.2",
+    "pricingReference": "antigravity-context-viewer@0.9.3"
+  },
+  "mode": "cdp-no-asar-patch",
+  "status": "deployed",
+  "deployedTo": "~/.gemini/config/plugins/obsidian-prism",
+  "customModules": [
+    "src/security/win-picker.mjs + prism-snip.exe --pick-file (native Win32 local wallpaper media picker)",
+    "src/daemon/snip/prism-snip.cs (v1.2.2 multi-shape markup tool: Rect/Ellipse/Rounded/Star/Heart + Shift 1:1 lock + modern glass HUD + Brush/Rect Mosaic + Text Font + HSV/Honeycomb Color Picker)",
+    "src/runtime/atmosphere-engine.js (lightweight 30fps Window Rain / Snow / Firefly / Sakura + procedural Web Audio rain ambience)",
+    "vendor/prism-dock/dock-tab-appearance.js + dock-tab-workspace.js (Atmosphere Studio & Prism Billing unified into Prism Dock Settings)",
+    "src/runtime/composer-snip.js + src/runtime/billing-pill.js (unified translucent frosted glass visuals)"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "antigravity-prism-billing",
+  "version": "1.3.2",
+  "description": "Antigravity Prism Billing — Pure-CDP optical UI, real-time CNY/USD billing & 6-month heatmap, native high-DPI screenshot & annotation studio, prompt snippets workbench, online 4K wallpapers, and 4-season interactive atmosphere studio for Antigravity. Derived from Obsidian Prism (GPL-3.0).",
+  "license": "GPL-3.0-only",
+  "author": "EchoWangYS (derived from Obsidian Prism by RMvdesi)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EchoWangYS/Antigravity-Prism-Billing.git"
+  },
+  "homepage": "https://github.com/EchoWangYS/Antigravity-Prism-Billing#readme",
+  "bugs": {
+    "url": "https://github.com/EchoWangYS/Antigravity-Prism-Billing/issues"
+  },
+  "funding": {
+    "type": "afdian",
+    "url": "https://afdian.com/a/echo_wys"
+  },
+  "private": false,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "antigravity",
+    "billing",
+    "quota",
+    "heatmap",
+    "screenshot",
+    "atmosphere",
+    "optical-ui",
+    "cdp",
+    "obsidian-prism-derivative"
+  ],
+  "scripts": {
+    "test": "node --max-old-space-size=1536 --test --test-concurrency=4 test/*.test.mjs test/gates/*.test.mjs",
+    "test:fast": "node scripts/run-tests.mjs --fast",
+    "inject": "node inject.js",
+    "watch": "node inject.js --watch",
+    "daemon": "node --max-old-space-size=768 sidecars/daemon/main.mjs",
+    "remove": "node remove.js",
+    "install:plugin": "node tools/install-plugin.cjs --install"
+  }
+}
