@@ -62,5 +62,5 @@ node tools/install-plugin.cjs
 
 ## Voluntary Support
 
-100% free and open source under GPL-3.0. Voluntary support is warmly appreciated:
+100% free and open source under GPL-3.0. If this tool helps your daily workflow, a free **Star** on GitHub or voluntary support on Afdian is warmly appreciated:
 - **Afdian**: <https://afdian.com/a/echo_wys>
