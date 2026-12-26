@@ -25,6 +25,15 @@
 
 ---
 
+## Preview
+
+<p align="center">
+  <img src="./assets/previews/preview-billing.png" alt="Top-bar frosted glass billing dashboard and 512K fluid context vial" width="100%" />
+</p>
+<p align="center">
+  <img src="./assets/previews/preview-studio.png" alt="Prompt snippets workbench, 4K online wallpaper gallery, and 4-season atmosphere studio" width="100%" />
+</p>
+
 ## Feature Summary
 
 | Area | Capabilities | Origin |

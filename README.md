@@ -25,6 +25,15 @@
 
 ---
 
+## 界面预览
+
+<p align="center">
+  <img src="./assets/previews/preview-billing.png" alt="顶栏磨砂额度账单大盘与 512K 实体液位试剂管" width="100%" />
+</p>
+<p align="center">
+  <img src="./assets/previews/preview-studio.png" alt="常用提示词工具箱、在线 4K 壁纸图库与四季互动窗景特效" width="100%" />
+</p>
+
 ## 功能总览
 
 | 模块 | 核心实用能力 | 来源说明 |
