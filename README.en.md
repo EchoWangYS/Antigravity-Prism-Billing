@@ -10,11 +10,11 @@
   <img src="https://img.shields.io/badge/Version-v1.3.3-4f46e5.svg" alt="Version: v1.3.3" />
   <img src="https://img.shields.io/badge/Platform-Windows-0ea5e9.svg" alt="Platform: Windows" />
   <img src="https://img.shields.io/badge/Mode-Pure%20CDP%20%7C%20Zero%20ASAR%20Patch-10b981.svg" alt="Pure CDP" />
-  <a href="https://afdian.com/a/echo_wys"><img src="https://img.shields.io/badge/Sponsor-Afdian-946ce6.svg" alt="Afdian" /></a>
+  <a href="#sponsor"><img src="https://img.shields.io/badge/Sponsor-WeChat%20Reward-07c160.svg" alt="WeChat Reward" /></a>
 </p>
 
 <p align="center">
-  <a href="./README.md">简体中文</a> | English | <a href="./CHANGELOG.md">Changelog</a> | <a href="https://afdian.com/a/echo_wys">Sponsor on Afdian</a>
+  <a href="./README.md">简体中文</a> | English | <a href="./CHANGELOG.md">Changelog</a> | <a href="#sponsor">Sponsor</a>
 </p>
 
 ---
@@ -69,7 +69,12 @@ node tools/install-plugin.cjs
 & "$env:APPDATA\Antigravity\bin\agy-node.cmd" tools/install-plugin.cjs
 ```
 
+<a id="sponsor"></a>
+
 ## Voluntary Support
 
-100% free and open source under GPL-3.0. If this tool helps your daily workflow, a free **Star** on GitHub or voluntary support on Afdian is warmly appreciated:
-- **Afdian**: <https://afdian.com/a/echo_wys>
+100% free and open source under GPL-3.0. If this tool helps your daily workflow, a free **Star** on GitHub or a voluntary coffee via WeChat Reward is warmly appreciated:
+
+<p align="center">
+  <img src="./assets/sponsor-wechat.jpg" alt="WeChat Reward QR Code" width="240" />
+</p>

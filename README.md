@@ -10,11 +10,11 @@
   <img src="https://img.shields.io/badge/Version-v1.3.3-4f46e5.svg" alt="Version: v1.3.3" />
   <img src="https://img.shields.io/badge/Platform-Windows-0ea5e9.svg" alt="Platform: Windows" />
   <img src="https://img.shields.io/badge/Mode-Pure%20CDP%20%7C%20Zero%20ASAR%20Patch-10b981.svg" alt="Pure CDP" />
-  <a href="https://afdian.com/a/echo_wys"><img src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E8%87%AA%E6%84%BF%E6%94%AF%E6%8C%81-946ce6.svg" alt="爱发电支持" /></a>
+  <a href="#sponsor"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E8%B5%9E%E8%B5%8F-%E8%AF%B7%E4%BD%9C%E8%80%85%E5%96%9D%E6%9D%AF%E5%92%96%E5%95%A1-07c160.svg" alt="微信赞赏" /></a>
 </p>
 
 <p align="center">
-  简体中文 | <a href="./README.en.md">English</a> | <a href="./CHANGELOG.md">更新日志</a> | <a href="https://afdian.com/a/echo_wys">爱发电支持</a>
+  简体中文 | <a href="./README.en.md">English</a> | <a href="./CHANGELOG.md">更新日志</a> | <a href="#sponsor">微信赞赏</a>
 </p>
 
 ---
@@ -116,11 +116,15 @@ node tools/install-plugin.cjs --uninstall
 
 ---
 
+<a id="sponsor"></a>
+
 ## 自愿支持
 
-本项目遵循 **GPL-3.0** 协议永久免费开源，无任何功能限制或付费墙。如果这个工具提升了你的日常使用体验，欢迎在页面右上角顺手点一颗免费的 **Star** 支持，也可以在爱发电自愿请作者喝杯咖啡：
+本项目遵循 **GPL-3.0** 协议永久免费开源，无任何功能限制或付费墙。如果这个工具提升了你的日常使用体验，欢迎在页面右上角顺手点一颗免费的 **Star** 支持，也可以通过下方微信赞赏码自愿请作者喝杯咖啡：
 
-- **爱发电**：<https://afdian.com/a/echo_wys>
+<p align="center">
+  <img src="./assets/sponsor-wechat.jpg" alt="微信赞赏码" width="240" />
+</p>
 
 ---
 
